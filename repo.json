@@ -1,0 +1,8 @@
+{
+  "name": "Movies-Drama",
+  "description": "Cloudstream Plugin Repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/sb0shakil-hub/Shakil/main/plugins.json"
+  ]
+}
